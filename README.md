@@ -244,6 +244,6 @@ This ensures long-term model reliability.
 
 ## 👤 Author
 
-Your Name  
+Abhay Mittal
 B.Tech Computer Science  
 Aspiring Data Scientist / ML Engineer
